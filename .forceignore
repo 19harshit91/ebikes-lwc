@@ -145,3 +145,14 @@ force-app/test/**
 
 # Default permission set
 **/permissionsets/sfdcInternalInt__sfdc_scrt2.permissionset-meta.xml
+
+# Shared org metadata — keep an E-Bikes deploy from replacing existing customizations
+**/layouts/Case-Case Layout.layout-meta.xml
+**/layouts/CaseClose-Close Case Layout.layout-meta.xml
+**/pages/CommunitiesLanding.page
+**/pages/CommunitiesLanding.page-meta.xml
+**/classes/CommunitiesLandingController.cls
+**/classes/CommunitiesLandingController.cls-meta.xml
+**/classes/CommunitiesLandingControllerTest.cls
+**/classes/CommunitiesLandingControllerTest.cls-meta.xml
+**/objects/Case/listViews/My_Cases.listView-meta.xml

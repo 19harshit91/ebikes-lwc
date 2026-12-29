@@ -25,9 +25,8 @@
     <referrerPolicyOriginWhenCrossOrigin
     >true</referrerPolicyOriginWhenCrossOrigin>
     <selfRegPage>CommunitiesSelfReg</selfRegPage>
-    <siteAdmin>test-kfy6zk1xg6ah@example.com</siteAdmin>
-    <siteGuestRecordDefaultOwner
-    >test-kfy6zk1xg6ah@example.com</siteGuestRecordDefaultOwner>
+    <siteAdmin>hshah@hcg.com</siteAdmin>
+    <siteGuestRecordDefaultOwner>hshah@hcg.com</siteGuestRecordDefaultOwner>
     <siteType>ChatterNetwork</siteType>
     <urlPathPrefix>ebikeslwrvforcesite</urlPathPrefix>
 </CustomSite>
